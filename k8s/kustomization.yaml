@@ -1,0 +1,7 @@
+resources:
+  - deployment.yaml
+  - service.yaml
+
+images:
+  - name: ghcr.io/OWNER/REPO   # Deployment의 image와 "레지스트리/owner/repo"가 정확히 일치해야 함
+    newTag: sha-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
